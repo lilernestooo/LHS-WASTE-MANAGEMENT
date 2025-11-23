@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #004d00, #006600, #00b300); 
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #90ee90; 
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.navbar h2 {
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.navbar .left {
+    margin-left: 20px;
+}
+
+.navbar .center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 15px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+table {
+    width: 80%;
+    margin-top: 120px; 
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    color: black;  
+    background-color: #f8f8f8;
+}
+
+th {
+    background-color: #90ee90;
+    color: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #d0f7db; 
+}
+
+.action-btn {
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background-color: #90ee90;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+}
+
+.action-btn.view {
+    background-color: #90ee90;
+}
+
+.action-btn.view:hover {
+    background-color: #76e076;
+}
+
+footer {
+    width: 100%;
+    background-color: #90ee90; 
+    text-align: center;
+    padding: 15px;
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+}

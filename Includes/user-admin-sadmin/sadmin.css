@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #004d00, #006600, #00b300); 
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.navbar {
+    background-color: #90EE90; 
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.navbar-left {
+    position: absolute;
+    left: 20px;  
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.navbar-center {
+    text-align: center; 
+    font-size: 24px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+    flex-grow: 1; 
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    position: absolute; 
+    right: 20px;  
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 15px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+
+.main-content {
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.main-content h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.dropdown-btn {
+    background-color: #90EE90;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    transition: 0.3s;
+}
+
+.dropdown-btn:hover {
+    background-color: #006600;
+}
+
+/* Arrow rotation */
+.dropdown-arrow {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.dropdown-arrow.open {
+    transform: rotate(180deg); 
+}
+
+.dropdown-content {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    color: #006400;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+.dropdown-content img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+
+}
+
+footer {
+    background-color: #90EE90; 
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: auto; 
+    color: white;
+}

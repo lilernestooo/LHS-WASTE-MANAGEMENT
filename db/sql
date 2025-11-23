@@ -1,0 +1,26 @@
+ALTER TABLE logs
+ADD COLUMN first_name VARCHAR(255) NOT NULL,
+ADD COLUMN last_name VARCHAR(255) NOT NULL,
+ADD COLUMN contact_number VARCHAR(20) NOT NULL,
+ADD COLUMN email VARCHAR(255) NOT NULL;
+
+/* for password reset */
+CREATE TABLE password_resets (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) NOT NULL,
+    token VARCHAR(255) NOT NULL,
+    expiry_time DATETIME NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+/* for collectors */
+ALTER TABLE logs ADD COLUMN is_collector TINYINT(2) DEFAULT 0;
+
+CREATE TABLE admin_table (
+    id INT AUTO_INCREMENT PRIMARY KEY, 
+    name VARCHAR(255) NOT NULL,
+    section VARCHAR(255) NOT NULL,     
+    school VARCHAR(255) NOT NULL,      
+    admin BOOLEAN NOT NULL             
+);
+
+NSERT INTO `admin_table` (`id`, `name`, `section`, `school`, `admin`) VALUES (NULL, 'LAZATIN, ERNEST BERNARD T.', 'BSIT-3E', 'DHVSU', '1'), (NULL, 'MANACOP, KEITH JEREMY', 'BSIT-3E', 'DHVSU', '1');

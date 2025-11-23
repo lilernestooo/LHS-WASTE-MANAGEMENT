@@ -1,0 +1,289 @@
+/* schedules.php */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #004d00, #006600, #00b300); 
+  color: #fff;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-navbar {
+  width: 100%;
+  background-color: #90EE90; 
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.admin-navbar h2 {
+  margin: 0;
+  padding: 0;
+  color: white; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.admin-navbar .admin-navbar-left {
+  margin-left: 20px;
+}
+
+.admin-navbar .admin-navbar-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.admin-navbar-right {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; 
+  justify-content: center; 
+  margin-left: auto; 
+  margin-right: 20px; 
+}
+
+.admin-navbar-right li {
+  margin-left: 20px; 
+}
+
+.admin-navbar-right li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.admin-navbar-right li a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+.admin-navbar-right {
+    flex-direction: column; 
+    align-items: flex-start; 
+    margin-left: 0; 
+    margin-right: 0; 
+}
+
+.admin-navbar-right li {
+    margin-left: 0; 
+    margin-bottom: 10px; 
+}
+}
+
+.admin-table {
+  margin-top: 120px; 
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th, .admin-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  color: black; 
+}
+
+.admin-table th {
+  background-color: #90ee90; 
+  color: white;
+}
+
+.admin-table td {
+  background-color: #f8f8f8;
+}
+
+.admin-search-box {
+  width: 80%; 
+  margin-top: 50px;
+  text-align: center;
+}
+
+.admin-search-box input {
+  padding: 8px;
+  width: 50%; 
+  font-size: 16px;
+  margin: 0 auto;
+  display: block; 
+}
+
+.admin-footer {
+  width: 100%;
+  background-color: #90EE90;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+/* sched.php */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body.collector-body {
+  background: linear-gradient(to right, #004d00, #006600, #00b300); 
+  color: #fff;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.collector-navbar {
+  width: 100%;
+  background-color: #90EE90; 
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.collector-navbar h2 {
+  margin: 0;
+  padding: 0;
+  color: white; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.collector-navbar .navbar-left {
+  margin-left: 20px;
+}
+
+.collector-navbar .navbar-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.collector-navbar-right {
+display: flex; 
+justify-content: flex-end; 
+align-items: center; 
+margin-right: 20px;
+margin-left: 20px;
+}
+
+.collector-navbar-right li {
+margin-left: 20px; 
+}
+
+.collector-navbar-right li a {
+color: white; 
+text-decoration: none; 
+font-size: 18px; 
+font-weight: 500; 
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.collector-navbar-right li a:hover {
+text-decoration: underline; 
+}
+
+@media (max-width: 768px) {
+.collector-navbar-right {
+  flex-direction: column; 
+  align-items: center; 
+}
+
+.collector-navbar-right li {
+  margin-left: 0; 
+  margin-bottom: 10px; 
+}
+}
+
+.collector-table {
+  margin-top: 120px; 
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.collector-table th, .collector-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  color: black; 
+}
+
+.collector-table th {
+  background-color: #90EE90; 
+  color: white;
+}
+
+.collector-table td {
+  background-color: #f8f8f8;
+}
+
+.collector-search-box {
+  width: 80%; 
+  margin-top: 40px;
+  text-align: center;
+}
+
+.collector-search-box input {
+  padding: 8px;
+  width: 50%; 
+  font-size: 16px;
+  margin: 0 auto;
+  display: block; 
+}
+
+.collector-action-btn {
+  padding: 8px 15px;
+  background-color: #32CD32; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.collector-action-btn:hover {
+  background-color: #228B22; 
+}
+
+.collector-footer {
+  width: 100%;
+  background-color:  #90EE90;
+  text-align: center;
+  padding: 15px;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
